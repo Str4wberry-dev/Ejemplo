@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecolink - Productos</title>
+  <link rel="stylesheet" href="assets/css/producto.css" />
+</head>
+
+<body>
+
+  <!-- === SIDEBAR LATERAL === -->
+  <aside class="sidebar">
+    <h2>EcoLink</h2>
+    <a href="producto.html">Inicio</a>
+    <a href="datos.html">Huella de carbono</a>
+    <a href="chatbot.html">Chat</a>
+    <a href="Intercambio.html">Intercambio</a>
+    <a href="interfax.html">Mi cuenta</a>
+    <a href="index.html">Salir</a>
+  </aside>
+
+  <!-- === CONTENIDO PRINCIPAL === -->
+  <main class="contenido">
+    <h1>Objetos disponibles</h1>
+
+    <div class="Baraja">
+
+      <div class="card" onclick="toggleCard(this)">
+        <img src="assets/images/obj1.jpg" alt="Objeto 1">
+        <p>Libro: Cien años de soledad</p>
+      </div>
+
+      <div class="card" onclick="toggleCard(this)">
+        <img src="assets/images/obj2.jpg" alt="Audífonos">
+        <p>Audifosnos Samsung</p>
+      </div>
+
+      <div class="card" onclick="toggleCard(this)">
+        <img src="assets/images/obj3.jpg" alt="Cuaderno">
+        <p> Celular</p>
+      </div>
+
+      <div class="card" onclick="toggleCard(this)">
+        <img src="assets/images/obj4.jpg" alt="Celular">
+        <p>DJI Air 3S </p>
+      </div>
+
+      <!-- Puedes seguir agregando más... -->
+
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

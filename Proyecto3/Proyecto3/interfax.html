@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil del Usuario</title>
+    <link rel="stylesheet" href="assets/css/perfil.css">
+</head>
+
+<body>
+  <!-- === SIDEBAR === -->
+  <aside class="sidebar">
+    <h2>EcoLink</h2>
+    <a href="producto.html">Inicio</a>
+    <a href="datos.html">Huella de carbono</a>
+    <a href="chatbot.html">Chat</a>
+    <a href="Intercambio.html" class="activo">Agregar Artículo</a>
+    <a href="interfax.html">Mi cuenta</a>
+    <a href="index.html">Salir</a>
+  </aside>
+
+    <div class="content">
+        <h1 class="titulo-perfil">Mi perfil</h1>
+
+        <div class="perfil-header">
+            <img src="assets/images/perfil.jpg" class="perfil-foto" alt="Foto de usuario">
+            <h2 class="perfil-nombre" id="perfil-nombre">
+            JUAN PEREZ
+            </h2>
+        </div>
+
+        <div class="perfil-grid">
+            <!-- Información básica -->
+            <div class="perfil-card">
+                <h3>Información básica</h3>
+
+                <div class="perfil-item">
+                    <span>Nombre completo:</span>
+                    <span id="nombre-info"> Juan Perez</span>
+                </div>
+
+                <div class="perfil-item">
+                    <span>Correo institucional:</span>
+                    <span id="correo-info"> admin@gmail.com</span>
+                </div>
+
+                <div class="perfil-item">
+                    <span>ID de estudiante:</span>
+                    <span>67834845</span>
+                </div>
+
+                <div class="perfil-item">
+                    <span>Contraseña:</span>
+                    <a href="#" class="link">Cambiar contraseña</a>
+                </div>
+            </div>
+
+            <!-- Gamificación -->
+            <div class="perfil-card">
+                <h3>Mi Racha Verde🏆</h3>
+
+                <div class="perfil-item">
+                    <span>Nivel:</span>
+                    <span id="nivel-usuario">Semillita 🌱</span>
+                </div>
+
+                <div class="perfil-item">
+                    <span>Puntos actuales:</span>
+                    <span id="puntos-usuario">0</span>
+                </div>
+
+                <div class="barra-progreso">
+                    <div id="barra-progreso-fill"></div>
+                </div>
+
+                <p class="nota-gamificacion">
+                    "Cuando compartes o intercambias, tu nivel avanza con una energía increíble. 
+                    ¡Tu impacto suma más de lo que crees!"🌱✨
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

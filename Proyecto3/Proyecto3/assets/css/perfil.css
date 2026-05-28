@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+}
+
+body {
+  background-color: #f5f9f5; /* Verde muy suave */
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: #27ae60;
+  padding: 30px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.sidebar a:hover {
+  background: #2ecc71;
+  transform: translateX(5px);
+}
+
+.content {
+  margin-left: 260px;
+  padding: 30px;
+  max-width: 900px; /* Para centrar mejor el contenido */
+  margin-right: auto;
+  margin-left: calc(260px + 50px);
+}
+
+/* ================= PERFIL ================= */
+
+.titulo-perfil {
+  font-family: "Playfair Display", serif;
+  color: #1e3d32;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.perfil-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  border: 1px solid #e3e9e5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 0 auto 30px auto; /* Centrado */
+}
+
+.perfil-foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #4CAF50;
+  object-fit: cover;
+}
+
+.perfil-nombre {
+  font-size: 30px;
+  color: #1f3d2e;
+  font-weight: 700;
+}
+
+/* ================= CARDS ================= */
+
+.perfil-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.perfil-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #ebf0ed;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: 0.2s ease-in-out;
+}
+
+.perfil-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+}
+
+.perfil-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2c5040;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* ================= ITEMS ================= */
+
+.perfil-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.perfil-item span {
+  font-size: 16px;
+  color: #333;
+}
+
+.link {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ================= BARRA DE PROGRESO ================= */
+
+.barra-progreso {
+  width: 100%;
+  height: 15px;
+  background: #c0e4c5;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+#barra-progreso-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4CAF50, #009966);
+  border-radius: 10px;
+  transition: width .5s ease;
+}
+
+.nota-gamificacion {
+  font-size: 14px;
+  color: #0a130b;
+  margin-top: 10px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ==== RESPONSIVE ==== */
+
+@media (max-width: 900px) {
+  .perfil-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    margin-left: 260px;
+    padding: 20px;
+  }
+
+  .perfil-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}

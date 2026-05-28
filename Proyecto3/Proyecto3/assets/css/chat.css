@@ -1,0 +1,227 @@
+/* ================================
+   RESET GENERAL
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Lora", serif;
+}
+
+html, body {
+  height: 100%;
+  background-color: #f5f9f5;
+  display: flex;
+  color: #1e3d32;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: #27ae60;
+  padding: 30px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.18);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-family: "Playfair Display", serif;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.14);
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.25s ease;
+  font-size: 1.1rem;
+}
+
+.sidebar a:hover {
+  background: #2ecc71;
+  transform: translateX(7px);
+}
+
+/* ================================
+   CONTENEDOR PRINCIPAL
+================================ */
+.ContenedorPe {
+  display: flex;
+  width: calc(100% - 260px);
+  margin-left: 260px;
+  min-height: 100vh;
+  background-color: #f5f9f5;
+}
+
+/* ================================
+   LISTA DE USUARIOS
+================================ */
+.perfectos-desconocidos {
+  width: 40%;
+  background-color: #cdecdc;
+  padding: 10px;
+  border-right: 2px solid #d6d6d6;
+  overflow-y: auto;
+}
+
+.UsuariosRandy {
+  padding: 10px;
+  background-color: #27ae60;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-family: "Playfair Display", serif;
+  text-align: center;
+}
+
+.UsuarioPD {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background-color: white;
+  border: 1px solid #d8eede;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.UsuarioPD:hover {
+  background-color: #dff3e3;
+  transform: translateX(4px);
+}
+
+.UsuarioPD img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+/* ================================
+   ÁREA DEL CHAT
+================================ */
+.contenedor-chat {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: white;
+  border-left: 1px solid #d8eede;
+}
+
+/* CABECERA */
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #e8f6ec;
+  border-bottom: 1px solid #d8eede;
+}
+
+.cabecera img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+}
+
+.info-cabecera .titulo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.3rem;
+}
+
+/* MENSAJES */
+.mensajes {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #ffffff;
+}
+
+.mensaje {
+  padding: 14px 18px;
+  border-radius: 12px;
+  max-width: 65%;
+  font-size: 15px;
+  line-height: 1.4;
+  position: relative;
+  padding-bottom: 22px;
+  display: inline-block;
+}
+
+/* Bot (izquierda) */
+.mensaje.bot {
+  background-color: #e6f4ea;
+  color: #1e3d32;
+  border: 1px solid #d8eede;
+  align-self: flex-start;
+}
+
+/* Usuario (derecha) */
+.mensaje.usuario {
+  background-color: #bcd6ff;
+  color: #000;
+  border: 1px solid #a2c2f3;
+  align-self: flex-end;
+}
+
+/* HORA DE LOS MENSAJES */
+.hora-mensaje {
+  position: absolute;
+  bottom: 4px;
+  right: 10px;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.mensaje.usuario .hora-mensaje {
+  color: #ffffffc7;
+}
+
+.mensaje.bot .hora-mensaje {
+  color: #000000a2;
+}
+
+/* INPUT */
+.entrada {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #d8eede;
+  background-color: #f0f7f2;
+  gap: 10px;
+}
+
+.entrada input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #c8dfcf;
+  border-radius: 10px;
+}
+
+.entrada button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #27ae60;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

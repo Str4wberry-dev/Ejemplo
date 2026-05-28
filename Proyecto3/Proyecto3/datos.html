@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huella de Carbono</title>
+    <link rel="stylesheet" href="assets/css/huella.css">
+</head>
+<body>
+    <div class="sidebar">
+          <!-- === SIDEBAR === -->
+  <aside class="sidebar">
+    <h2>EcoLink</h2>
+    <a href="producto.html">Inicio</a>
+    <a href="datos.html">Huella de carbono</a>
+    <a href="chatbot.html">Chat</a>
+    <a href="Intercambio.html" class="activo">Agregar Artículo</a>
+    <a href="interfax.html">Mi cuenta</a>
+    <a href="index.html">Salir</a>
+  </aside>
+    </div>
+
+    <div class="container">
+        <h1 class="titulo">Tu Impacto Ambiental</h1>
+        <p class="subtitulo">Cada acción suma. Mira cuánto has ayudado al planeta.</p>
+
+        <!-- Sección principal -->
+        <div class="impacto-total-card">
+            <h2>Impacto Ecológico Total</h2>
+            <div id="impactoPorcentaje" class="impacto-numero">0%</div>
+
+            <div class="barra">
+                <div id="barraProgreso"></div>
+            </div>
+
+            <p id="mensajeMotivador" class="motivador"></p>
+        </div>
+
+        <h2 class="titulo-secundario">Tus acciones</h2>
+        <div id="listaAcciones" class="lista-acciones"></div>
+    </div>
+
+<script src="assets/js/huella.js"></script>
+</body>
+</html>

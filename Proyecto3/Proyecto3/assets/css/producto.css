@@ -1,0 +1,112 @@
+/* ================================
+   CONFIGURACIÓN GENERAL
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+}
+
+body {
+  background-color: #f5f9f5; /* Verde muy suave */
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================================
+   SIDEBAR LATERAL
+================================ */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: #27ae60; /* Verde principal */
+  padding: 30px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.sidebar a:hover {
+  background: #2ecc71; /* Hover más claro */
+  transform: translateX(5px);
+}
+
+/* ================================
+   CONTENIDO
+================================ */
+.contenido {
+  margin-left: 260px;
+  padding: 40px;
+  flex: 1;
+  min-height: 100vh;
+}
+
+.contenido h1 {
+  font-family: "Playfair Display", serif;
+  color: #1e3d32; /* Verde oscuro elegante */
+  font-size: 2.3rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* ================================
+   BARAJA DE OBJETOS
+================================ */
+.Baraja {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  border-radius: 15px;
+  padding: 15px;
+  border: 1px solid #d8eede; /* borde sutil verde */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #333;
+  font-size: 1rem;
+  font-weight: bold;
+}

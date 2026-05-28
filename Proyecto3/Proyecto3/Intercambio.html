@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agregar Artículo - EcoLink</title>
+  <link rel="stylesheet" href="assets/css/intercambio.css">
+</head>
+
+<body>
+
+  <!-- === SIDEBAR === -->
+  <aside class="sidebar">
+    <h2>EcoLink</h2>
+    <a href="producto.html">Inicio</a>
+    <a href="datos.html">Huella de carbono</a>
+    <a href="chatbot.html">Chat</a>
+    <a href="Intercambio.html" class="activo">Agregar Artículo</a>
+    <a href="interfax.html">Mi cuenta</a>
+    <a href="index.html">Salir</a>
+  </aside>
+
+  <!-- === CONTENIDO PRINCIPAL === -->
+  <main class="contenido">
+
+    <h1>Agregar artículo para intercambio</h1>
+
+    <form id="intercambi" class="formulario">
+  
+      <label for="nombrintercambio">Nombre del objeto:</label>
+      <input type="text" id="nombrintercambio" name="nombrintercambio" required>
+
+      <label for="categoria">Categoría:</label>
+        <select id="categoria" name="categoria" required>
+          <option value="">Selecciona una categoría</option>
+          <option value="libros">📚 Libros</option>
+          <option value="tecnologia">💻 Aparatos tecnológicos</option>
+          <option value="otros">🔧 Otros</option>
+          </select>
+
+      <label for="intermagen">Imagen del objeto:</label>
+      <input type="file" id="intermagen" accept="image/*" required>
+
+      <label for="desintercion">Descripción:</label>
+      <textarea id="desintercion" name="desintercion" rows="4" required></textarea>
+
+      <button type="submit">Agregar</button>
+    </form>
+
+    <div id="vistaPrevia" class="preview"></div>
+
+  </main>
+
+  <script src="assets/js/script.js"></script>
+
+</body>
+</html>
